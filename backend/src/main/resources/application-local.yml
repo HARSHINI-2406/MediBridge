@@ -1,0 +1,17 @@
+# Explicit local-dev profile using persistent file-backed H2 in PostgreSQL compatibility mode.
+# Primary default ('dev') and production ('prod') profiles ALWAYS use PostgreSQL + Flyway.
+spring:
+  datasource:
+    url: jdbc:h2:file:./data/medibridge-local;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DEFAULT_NULL_ORDERING=HIGH;AUTO_SERVER=TRUE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+  flyway:
+    enabled: false
+
+logging:
+  level:
+    in.medibridge: INFO

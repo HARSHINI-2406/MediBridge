@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mb-canvas: #F8FAF9;
+  --color-mb-surface: #FFFFFF;
+  --color-mb-sage: #E8F1EC;
+  --color-mb-sage-mid: #6F9B82;
+  --color-mb-teal: #1F6E6C;
+  --color-mb-teal-dark: #165251;
+  --color-mb-ink: #17211F;
+  --color-mb-muted: #52635F;
+  --color-mb-border: #DCE4E0;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-mb-ink);
+    background-color: var(--color-mb-canvas);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid #1F6E6C;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.mb-card {
+  background: #FFFFFF;
+  border: 1px solid #DCE4E0;
+  border-radius: 1rem;
+  box-shadow: 0 1px 2px rgba(23, 33, 31, 0.04), 0 4px 16px -8px rgba(31, 110, 108, 0.08);
+}
+
+.mb-input {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid #DCE4E0;
+  background-color: #FFFFFF;
+  padding: 0.625rem 0.875rem;
+  font-size: 0.875rem;
+  color: #17211F;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.mb-input:focus {
+  border-color: #1F6E6C;
+  box-shadow: 0 0 0 3px rgba(31, 110, 108, 0.12);
+  outline: none;
+}
+
+.mb-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.75rem;
+  background-color: #1F6E6C;
+  color: #FFFFFF;
+  font-weight: 600;
+  font-size: 0.875rem;
+  padding: 0.625rem 1.25rem;
+  transition: background-color 150ms ease, transform 120ms ease;
+}
+
+.mb-btn-primary:hover:not(:disabled) {
+  background-color: #165251;
+}
+
+.mb-btn-primary:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.mb-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.75rem;
+  border: 1px solid #DCE4E0;
+  background-color: #FFFFFF;
+  color: #17211F;
+  font-weight: 600;
+  font-size: 0.875rem;
+  padding: 0.625rem 1.25rem;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.mb-btn-secondary:hover:not(:disabled) {
+  background-color: #E8F1EC;
+  border-color: #BFD0C7;
+}

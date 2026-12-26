@@ -1,0 +1,5 @@
+logging:
+  level:
+    in.medibridge: DEBUG
+    org.springframework.security: INFO
+    org.flywaydb: INFO
