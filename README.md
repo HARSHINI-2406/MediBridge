@@ -1,5 +1,7 @@
 # MediBridge — Care Without Distance
 
+Live-Link : https://medibridge-telemedicine-v6c5.vercel.app/
+
 A full-stack, security-first telemedicine platform built with **React + TypeScript + Vite + Tailwind CSS**, **Spring Boot 3 (Java 17)**, **PostgreSQL 18 + Flyway**, **WebRTC**, and **real SMTP email delivery**.
 
 ## Key Principles
